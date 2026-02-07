@@ -1,0 +1,31 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.logo{
+    font-weight: bold;
+    font-size: 30px;
+
+    
+}
+
+.footer{
+    height: 20px;
+    text-align: center;
+}
+
+.margin{
+    margin: 45px;
+}
+
+.text{
+    margin: 45px;
+    
+}
+
+.zn{
+    font-weight: bold;
+    text-align: center;
+}
